@@ -219,11 +219,11 @@ ROM_START( ninjashot )
 	// IC29-IC31 not populated, the CG ROM test expects them to read as 0xffff
 	ROM_LOAD( "dragon_ascii_jpn_chr-08_4858.ic32", 0x7000000, 0x1000000, CRC(4666975d) SHA1(9d3c8ddb4f57b6b868a7bc0c87450365a34999da) )
 
-	ROM_REGION( 0x800000, "sound1", ROMREGION_ERASEFF )
-	ROM_LOAD( "sound-1.ic81", 0x000000, 0x800000, NO_DUMP )
+	ROM_REGION( 0x800000, "sound1", 0 )
+	ROM_LOAD( "ninja_shot_jpn_sound_da3c.ic81", 0x000000, 0x800000, CRC(6aa5cd71) SHA1(47a9f2d286343f06a74bfc70424b4dcbb95942a6) )
 
-	ROM_REGION( 0x800000, "sound2", ROMREGION_ERASEFF )
-	ROM_LOAD( "sound-2.ic82", 0x000000, 0x800000, NO_DUMP )
+	ROM_REGION( 0x800000, "sound2", 0 )
+	ROM_LOAD( "ninja_shot_jpn_sound_da3c.ic82", 0x000000, 0x800000, CRC(6aa5cd71) SHA1(47a9f2d286343f06a74bfc70424b4dcbb95942a6) ) // same contents as IC81
 
 	ROM_REGION( 0x20000, "we300", 0 ) // encrypted
 	ROM_LOAD( "eps_bank_ver_1_00_a928.ic66", 0x00000, 0x20000, CRC(32300499) SHA1(a84a2195ab720d7852b7e4c52cb0d77c25b6a723) ) // 32 KB repeated four times
