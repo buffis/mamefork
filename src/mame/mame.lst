@@ -44291,6 +44291,10 @@ dm7000
 @source:skeleton/dps1.cpp
 dps1
 
+@source:skeleton/dragon_t0307.cpp
+furaijin
+ninjashot
+
 @source:skeleton/dsb46.cpp
 dsb46
 
